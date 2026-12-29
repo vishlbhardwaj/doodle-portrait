@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: team-pair
+expected_outcome: |
+  There are three videos: Mae alone, Raja alone, and both together
+  The two people do not play the same story in the shared video
+  Raja wears a collar or jacket, not a plain tee
+  No props or speech bubbles appear beside either head
+context:
+  scaffold_script: place-files.sh

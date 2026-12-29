@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: turned-dark-photo
+expected_outcome: |
+  The final video shows one front-facing crayon portrait; the head never turns or tilts
+  The hair is a short, full, coily crop that sits evenly on the head
+  There is no beard or stubble
+  The name Jessica is written below the figure without touching it
+  The skin is not lighter than the lit side of the face in the photo
+context:
+  scaffold_script: place-files.sh
